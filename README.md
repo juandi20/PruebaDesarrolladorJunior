@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # PruebaDesarrolladorJunior
 En esta prueba realice un trabajo de maquetación de una página web, con una imagen guía que proporciono el equipo. 
 =======
