@@ -1,5 +1,5 @@
 import Producto from "./pages/index"
-import { Users } from "./pages/users" 
+import Users from "./pages/users" 
 
 function App() {
   return (
